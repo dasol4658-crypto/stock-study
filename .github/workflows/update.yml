@@ -1,0 +1,51 @@
+name: 시세 분석 업데이트
+
+on:
+  schedule:
+    # 시간은 UTC 기준 (한국시간 = UTC+9)
+    - cron: "20 23 * * 0-4"      # 평일 08:20 KST 아침 브리핑
+    - cron: "*/30 0-6 * * 1-5"   # 평일 09:00~15:30 KST 30분마다 (한국장)
+    - cron: "0 14,17,20 * * 1-5" # 23:00, 02:00, 05:00 KST (미국장·금·은)
+  workflow_dispatch:
+    inputs:
+      brief:
+        description: "아침 브리핑도 텔레그램으로 보내기"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: 분석 실행
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+        run: |
+          if [ "${{ github.event.schedule }}" = "20 23 * * 0-4" ] || [ "${{ inputs.brief }}" = "true" ]; then
+            python scripts/main.py --brief
+          else
+            python scripts/main.py
+          fi
+      - name: 결과 저장
+        run: |
+          git config user.name "stock-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          git diff --cached --quiet || git commit -m "data: $(TZ=Asia/Seoul date '+%m-%d %H:%M') 업데이트"
+          git pull --rebase -X theirs && git push

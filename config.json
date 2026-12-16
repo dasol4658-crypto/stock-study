@@ -1,0 +1,137 @@
+{
+  "assets": [
+    {
+      "id": "samsung",
+      "name": "삼성전자",
+      "ticker": "005930.KS",
+      "group": "kr_semi",
+      "currency": "KRW",
+      "holding": true,
+      "dart_corp": "00126380",
+      "news_query": "삼성전자 주가"
+    },
+    {
+      "id": "hynix",
+      "name": "SK하이닉스",
+      "ticker": "000660.KS",
+      "group": "kr_semi",
+      "currency": "KRW",
+      "holding": true,
+      "dart_corp": "00164779",
+      "news_query": "SK하이닉스 주가"
+    },
+    {
+      "id": "gold",
+      "name": "금 (국제 선물)",
+      "ticker": "GC=F",
+      "group": "metal",
+      "currency": "USD",
+      "holding": true,
+      "news_query": "금값 국제 금 시세"
+    },
+    {
+      "id": "silver",
+      "name": "은 (국제 선물)",
+      "ticker": "SI=F",
+      "group": "metal",
+      "currency": "USD",
+      "holding": true,
+      "news_query": "은값 국제 은 시세"
+    },
+    {
+      "id": "spy",
+      "name": "S&P500 (SPY)",
+      "ticker": "SPY",
+      "group": "us_index",
+      "currency": "USD",
+      "holding": false,
+      "news_query": "S&P500 뉴욕증시"
+    },
+    {
+      "id": "qqq",
+      "name": "나스닥100 (QQQ)",
+      "ticker": "QQQ",
+      "group": "us_index",
+      "currency": "USD",
+      "holding": false,
+      "news_query": "나스닥 뉴욕증시"
+    },
+    {
+      "id": "kospi",
+      "name": "코스피",
+      "ticker": "^KS11",
+      "group": "kr_index",
+      "currency": "PT",
+      "holding": false,
+      "news_query": "코스피 외국인"
+    }
+  ],
+  "indicators": [
+    {
+      "id": "sox",
+      "name": "필라델피아 반도체",
+      "ticker": "^SOX",
+      "note": "한국 반도체 선행지표"
+    },
+    {
+      "id": "nvda",
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "note": "AI 반도체 수요"
+    },
+    {
+      "id": "mu",
+      "name": "마이크론",
+      "ticker": "MU",
+      "note": "메모리 업황"
+    },
+    {
+      "id": "tsm",
+      "name": "TSMC (ADR)",
+      "ticker": "TSM",
+      "note": "파운드리 업황"
+    },
+    {
+      "id": "gspc",
+      "name": "S&P500 지수",
+      "ticker": "^GSPC",
+      "note": "미국 시장"
+    },
+    {
+      "id": "ixic",
+      "name": "나스닥 종합",
+      "ticker": "^IXIC",
+      "note": "미국 기술주"
+    },
+    {
+      "id": "vix",
+      "name": "VIX 공포지수",
+      "ticker": "^VIX",
+      "note": "20↑ 불안, 30↑ 공포"
+    },
+    {
+      "id": "tnx",
+      "name": "미 10년물 금리",
+      "ticker": "^TNX",
+      "note": "금리↑ 성장주·금에 부담"
+    },
+    {
+      "id": "dxy",
+      "name": "달러인덱스",
+      "ticker": "DX-Y.NYB",
+      "note": "달러↑ 금·은에 부담"
+    },
+    {
+      "id": "usdkrw",
+      "name": "원/달러 환율",
+      "ticker": "KRW=X",
+      "note": "환율↑ 외국인 매도 압력"
+    }
+  ],
+  "signal": {
+    "strong": 40,
+    "normal": 15,
+    "short_horizon_days": 10,
+    "long_horizon_days": 60
+  }
+}
