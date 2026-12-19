@@ -1,0 +1,37 @@
+{
+ "samsung": {
+  "short_tone": "hold",
+  "long_tone": "sell",
+  "seen_disclosures": []
+ },
+ "hynix": {
+  "short_tone": "hold",
+  "long_tone": "sell",
+  "seen_disclosures": []
+ },
+ "gold": {
+  "short_tone": "sell",
+  "long_tone": "sell",
+  "seen_disclosures": []
+ },
+ "silver": {
+  "short_tone": "hold",
+  "long_tone": "sell",
+  "seen_disclosures": []
+ },
+ "spy": {
+  "short_tone": "buy",
+  "long_tone": "hold",
+  "seen_disclosures": []
+ },
+ "qqq": {
+  "short_tone": "buy",
+  "long_tone": "sell",
+  "seen_disclosures": []
+ },
+ "kospi": {
+  "short_tone": "hold",
+  "long_tone": "sell",
+  "seen_disclosures": []
+ }
+}
