@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>주식 공부방</title>
+<script>
+  // 잘못된 주소(예: /stock-study/docs/)로 들어오면 앱 첫 화면으로 보냄
+  var seg = location.pathname.split("/").filter(Boolean)[0];
+  location.replace("/" + (seg ? seg + "/" : ""));
+</script></head>
+<body><a href="/stock-study/">주식 공부방 열기</a></body></html>
