@@ -5,9 +5,10 @@
   "seen_disclosures": []
  },
  "hynix": {
-  "short_tone": "hold",
+  "short_tone": "buy",
   "long_tone": "sell",
-  "seen_disclosures": []
+  "seen_disclosures": [],
+  "short_alert_at": "2026-12-21T08:53:19.866561+09:00"
  },
  "gold": {
   "short_tone": "sell",
@@ -15,9 +16,10 @@
   "seen_disclosures": []
  },
  "silver": {
-  "short_tone": "hold",
+  "short_tone": "buy",
   "long_tone": "sell",
-  "seen_disclosures": []
+  "seen_disclosures": [],
+  "short_alert_at": "2026-12-21T08:53:19.866561+09:00"
  },
  "spy": {
   "short_tone": "buy",
@@ -30,8 +32,9 @@
   "seen_disclosures": []
  },
  "kospi": {
-  "short_tone": "hold",
+  "short_tone": "buy",
   "long_tone": "sell",
-  "seen_disclosures": []
+  "seen_disclosures": [],
+  "short_alert_at": "2026-12-21T08:53:19.866561+09:00"
  }
 }
