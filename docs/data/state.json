@@ -7,10 +7,10 @@
   "move_alert_day": "2026-12-21"
  },
  "hynix": {
-  "short_tone": "hold",
+  "short_tone": "buy",
   "long_tone": "sell",
   "seen_disclosures": [],
-  "short_alert_at": "2026-12-21T12:14:01.133903+09:00"
+  "short_alert_at": "2026-12-21T16:50:40.146516+09:00"
  },
  "gold": {
   "short_tone": "sell",
