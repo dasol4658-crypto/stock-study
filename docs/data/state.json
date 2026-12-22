@@ -1,23 +1,23 @@
 {
  "samsung": {
-  "short_tone": "buy",
+  "short_tone": "hold",
   "long_tone": "sell",
   "seen_disclosures": [],
-  "short_alert_at": "2026-12-22T08:49:52.638106+09:00",
+  "short_alert_at": "2026-12-22T12:35:42.619089+09:00",
   "move_alert_day": "2026-12-22"
  },
  "hynix": {
-  "short_tone": "buy",
+  "short_tone": "hold",
   "long_tone": "sell",
   "seen_disclosures": [],
-  "short_alert_at": "2026-12-22T08:49:52.638106+09:00",
+  "short_alert_at": "2026-12-22T12:35:42.619089+09:00",
   "move_alert_day": "2026-12-22"
  },
  "gold": {
-  "short_tone": "sell",
+  "short_tone": "hold",
   "long_tone": "sell",
   "seen_disclosures": [],
-  "short_alert_at": "2026-12-22T08:49:52.638106+09:00"
+  "short_alert_at": "2026-12-22T12:35:42.619089+09:00"
  },
  "silver": {
   "short_tone": "hold",
