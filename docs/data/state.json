@@ -1,9 +1,9 @@
 {
  "samsung": {
-  "short_tone": "hold",
+  "short_tone": "buy",
   "long_tone": "sell",
   "seen_disclosures": [],
-  "short_alert_at": "2026-12-23T15:37:21.879846+09:00",
+  "short_alert_at": "2026-12-24T13:39:43.870151+09:00",
   "move_alert_day": "2026-12-23"
  },
  "hynix": {
