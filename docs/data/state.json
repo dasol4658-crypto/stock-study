@@ -7,10 +7,10 @@
   "move_alert_day": "2026-12-23"
  },
  "hynix": {
-  "short_tone": "sell",
+  "short_tone": "hold",
   "long_tone": "sell",
   "seen_disclosures": [],
-  "short_alert_at": "2026-12-28T23:50:35.643095+09:00",
+  "short_alert_at": "2026-12-29T05:36:06.096054+09:00",
   "move_alert_day": "2026-12-24"
  },
  "gold": {
@@ -27,9 +27,9 @@
  },
  "spy": {
   "short_tone": "hold",
-  "long_tone": "hold",
+  "long_tone": "buy",
   "seen_disclosures": [],
-  "long_alert_at": "2026-12-28T23:50:35.643095+09:00",
+  "long_alert_at": "2026-12-29T05:36:06.096054+09:00",
   "short_alert_at": "2026-12-28T11:38:20.798724+09:00"
  },
  "qqq": {
