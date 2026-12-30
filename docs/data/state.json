@@ -20,10 +20,10 @@
   "short_alert_at": "2026-12-30T10:31:55.121241+09:00"
  },
  "silver": {
-  "short_tone": "sell",
+  "short_tone": "hold",
   "long_tone": "sell",
   "seen_disclosures": [],
-  "short_alert_at": "2026-12-30T02:40:29.627392+09:00"
+  "short_alert_at": "2026-12-30T14:40:09.945858+09:00"
  },
  "spy": {
   "short_tone": "hold",
